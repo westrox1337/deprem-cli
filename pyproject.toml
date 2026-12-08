@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deprem-cli"
+version = "0.1.0"
+description = "Kandilli ve AFAD verileriyle terminalden son depremler, filtreler ve izleme/bildirim. Bağımlılık yok."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "westrox1337" }]
+
+[project.scripts]
+deprem = "deprem.__main__:main"
+
+[tool.setuptools]
+packages = ["deprem"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
